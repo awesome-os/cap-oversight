@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-oversight",
+  "name": "Awesome-OS Oversight Capability",
+  "version": "0.0.0-t95b29554.7c3aad85.81462a7a.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "Awesome-OS Org & CAS Oversight Dashboard capability aggregating live DEPS, org-graph, SemVer-Triplet ABI health, layer distribution, and OCI-CAS mirror telemetry.",
+  "kinds": [
+    "service"
+  ],
+  "isolation": "section",
+  "osCaps": [
+    "PROACTOR_NATIVE_IO"
+  ],
+  "provides": [
+    "oversight.summarize",
+    "oversight.renderHtml"
+  ],
+  "requires": [],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "capability": "src/capability.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "95b29554",
+    "signature": "7c3aad85",
+    "impl": "81462a7a"
+  }
+}

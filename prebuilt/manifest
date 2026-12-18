@@ -1,0 +1,12 @@
+# Release OCI layers for awesome-os/cap-oversight (data-only, SHA-256 pinned)
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-t95b29554.7c3aad85.81462a7a.0
+abi=95b29554
+signature=7c3aad85
+impl=81462a7a
+version=0.0.0-t95b29554.7c3aad85.81462a7a.0
+release=https://github.com/awesome-os/cap-oversight/releases/download/v0.0.0-t95b29554.7c3aad85.81462a7a.0
+source_commit=0000000000000000000000000000000000000000
+win32_x86_64=a001dfe4d1597e056821a030f718e4d129d0efab23beeb4d44167504daf83479
+linux_x86_64=a001dfe4d1597e056821a030f718e4d129d0efab23beeb4d44167504daf83479
+linux_aarch64=a001dfe4d1597e056821a030f718e4d129d0efab23beeb4d44167504daf83479
+darwin_arm64=a001dfe4d1597e056821a030f718e4d129d0efab23beeb4d44167504daf83479

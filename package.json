@@ -1,0 +1,16 @@
+{
+  "name": "@awesome-os/cap-oversight",
+  "version": "0.0.0-t95b29554.7c3aad85.81462a7a.0",
+  "type": "module",
+  "description": "Awesome-OS Org & CAS Oversight Dashboard Capability — live DEPS, org-graph, SemVer-Triplet, and OCI-CAS mirror telemetry",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/oversight.test.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack",
+    "build:pages": "node scripts/build-pages.mts"
+  },
+  "license": "Apache-2.0"
+}
