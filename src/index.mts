@@ -916,6 +916,7 @@ export function renderOversightHtml(options: RenderOversightHtmlOptions = {}): s
 </style>
 </head>
 <body>
+<awesome-os-nav active="engineering" src="https://awesome-os.github.io/nav.json"></awesome-os-nav>
 <header class="topbar">
   <div class="brand">
     <div>
@@ -1259,6 +1260,7 @@ export function renderOversightHtml(options: RenderOversightHtmlOptions = {}): s
   fetchLiveTelemetry();
 })();
 </script>
+<script src="https://awesome-os.github.io/nav.js" defer></script>
 </body>
 </html>
 `;
